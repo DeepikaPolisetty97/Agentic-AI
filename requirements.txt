@@ -1,0 +1,13 @@
+'''
+Streamlit: 
+	Used to create the chatbot web interface.
+	It provides the text area, buttons, messages and displays AI responses.
+
+Ollama: 
+	Python library used to connect our Python application
+	with the Ollama application running locally.
+	It sends prompts to the AI model and receives responses.
+'''
+
+streamlit 
+ollama
